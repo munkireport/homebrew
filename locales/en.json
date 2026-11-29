@@ -1,7 +1,8 @@
 {
-    "reporttitle": "Homebrew Report",
-    "clienttitle": "Homebrew",
-    "clienttab": "Homebrew",
+    "reporttitle": "Homebrew Packages Report",
+    "report": "Homebrew Packages Report",
+    "clienttitle": "Homebrew Packages",
+    "clienttab": "Homebrew Packages",
     "aliases": "Aliases",
     "build_dependencies": "Build Dependancies",
     "caveats": "Caveats",
@@ -35,5 +36,13 @@
     "deprecation_date": "Deprecation Date",
     "deprecation_reason": "Deprecation Reason",
     "install_time": "Install Time",
-    "installed_version": "Version Installed"
+    "installed_version": "Version Installed",
+    "outdated_packages": "Outdated Packages",
+    "deprecated_packages": "Deprecated Packages",
+    "packages_by_name": "Packages by Name",
+    "tooltips": {
+        "outdated_packages": "Homebrew packages with newer versions available—may include security or bug fixes.",
+        "deprecated_packages": "Homebrew packages marked deprecated by maintainers—may stop working on future macOS.",
+        "packages_by_name": "Homebrew packages installed across the fleet, with install counts."
+    }
 }
