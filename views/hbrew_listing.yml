@@ -1,4 +1,5 @@
-i18n_title: homebrew.reporttitle
+i18n_title: homebrew.clienttitle
+js_link: module/homebrew/js/homebrew
 not_null_column: homebrew.full_name
 table:
   - column: machine.computer_name
@@ -11,12 +12,26 @@ table:
   - {i18n_header: homebrew.install_time, column: homebrew.install_time, formatter: timestampToMoment}
   - {i18n_header: homebrew.installed_version, column: homebrew.installed_version}
   - {i18n_header: homebrew.versions_stable, column: homebrew.versions_stable}
-  - {i18n_header: homebrew.outdated, column: homebrew.outdated, formatter: binaryYesNo}
+  - column: homebrew.outdated
+    i18n_header: homebrew.outdated
+    formatter: formatHomebrewOutdated
+    filter: outdated_filter
   - {i18n_header: homebrew.linked_keg, column: homebrew.linked_keg}
-  - {i18n_header: homebrew.built_as_bottle, column: homebrew.built_as_bottle, formatter: binaryYesNo}
-  - {i18n_header: homebrew.installed_as_dependency, column: homebrew.installed_as_dependency, formatter: binaryYesNo}
-  - {i18n_header: homebrew.installed_on_request, column: homebrew.installed_on_request, formatter: binaryYesNo}
-  - {i18n_header: homebrew.poured_from_bottle, column: homebrew.poured_from_bottle, formatter: binaryYesNo}
-  - {i18n_header: homebrew.deprecated, column: homebrew.deprecated, formatter: binaryYesNo}
+  - column: homebrew.built_as_bottle
+    i18n_header: homebrew.built_as_bottle
+    formatter: formatHomebrewPlain
+  - column: homebrew.installed_as_dependency
+    i18n_header: homebrew.installed_as_dependency
+    formatter: formatHomebrewPlain
+  - column: homebrew.installed_on_request
+    i18n_header: homebrew.installed_on_request
+    formatter: formatHomebrewPlain
+  - column: homebrew.poured_from_bottle
+    i18n_header: homebrew.poured_from_bottle
+    formatter: formatHomebrewPlain
+  - column: homebrew.deprecated
+    i18n_header: homebrew.deprecated
+    formatter: formatHomebrewDeprecated
+    filter: deprecated_filter
   - {i18n_header: homebrew.deprecation_date, column: homebrew.deprecation_date}
   

@@ -1,0 +1,6 @@
+1:
+    homebrew_packages: {  }
+    homebrew_outdated_packages: {  }
+    homebrew_deprecated_packages: {  }
+
+display_name: Homebrew Report

@@ -1,7 +1,8 @@
 {
-    "reporttitle": "Rapport Homebrew",
-    "clienttitle": "Homebrew",
-    "clienttab": "Homebrew",
+    "reporttitle": "Rapport Paquets Homebrew",
+    "report": "Rapport Paquets Homebrew",
+    "clienttitle": "Paquets Homebrew",
+    "clienttab": "Paquets Homebrew",
     "aliases": "Alias",
     "build_dependencies": "Dépendances",
     "caveats": "Caveats",
@@ -30,5 +31,13 @@
     "versions_stable": "Version stable",
     "versions_devel": "Version de développement disponible",
     "versions_bottle": "Bottles disponibles",
-    "versions_head": "Head disponibles"
+    "versions_head": "Head disponibles",
+    "outdated_packages": "Paquets obsolètes",
+    "deprecated_packages": "Paquets dépréciés",
+    "packages_by_name": "Paquets par nom",
+    "tooltips": {
+        "outdated_packages": "Paquets Homebrew avec une version plus récente—corrections ou sécurité possibles.",
+        "deprecated_packages": "Paquets Homebrew marqués obsolètes—peuvent cesser de fonctionner sur de futurs macOS.",
+        "packages_by_name": "Paquets Homebrew installés dans le parc, avec compteurs."
+    }
 }

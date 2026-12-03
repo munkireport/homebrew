@@ -1,0 +1,20 @@
+type: button
+widget_id: homebrew_deprecated_packages-widget
+api_url: /module/homebrew/get_button_widget/deprecated
+i18n_title: homebrew.deprecated_packages
+i18n_tooltip: homebrew.tooltips.deprecated_packages
+listing_link: /show/listing/homebrew/homebrew
+icon: fa-exclamation-triangle
+buttons:
+  - label: yes
+    i18n_label: yes
+    class: btn-danger
+    search_component: deprecated_yes
+  - label: no
+    i18n_label: no
+    class: btn-success
+    search_component: deprecated_no
+  - label: unknown
+    i18n_label: unknown
+    class: btn-default
+    search_component: deprecated_unknown

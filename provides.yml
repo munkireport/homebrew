@@ -7,3 +7,18 @@ listings:
     homebrew:
         view: hbrew_listing
         i18n: homebrew.clienttitle
+widgets:
+    homebrew_outdated_packages:
+        view: outdated_widget
+        i18n: homebrew.outdated_packages
+    homebrew_deprecated_packages:
+        view: deprecated_widget
+        i18n: homebrew.deprecated_packages
+    homebrew_packages:
+        view: homebrew_packages_widget
+        i18n: homebrew.packages_by_name
+reports:
+    homebrew:
+        view: homebrew_report
+        i18n: homebrew.reporttitle
+        type: yaml
