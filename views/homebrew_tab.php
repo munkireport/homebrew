@@ -1,14 +1,4 @@
 <div id="homebrew-tab"></div>
-<?php
-$enabled_modules = conf('modules', array());
-if (in_array('homebrew_info', $enabled_modules)):
-?>
-<div id="homebrew_info_btn" style="font-size: large; float: right; margin-right: 10px;">
-    <a href="<?php echo url('clients/detail/'.$serial_number); ?>#tab_homebrew_info-tab" title="Homebrew Info">
-        <i class="btn btn-default tab-btn fa fa-info-circle"></i>
-    </a>
-</div>
-<?php endif; ?>
 <h2 data-i18n="homebrew.clienttab"></h2>
 <div id="homebrew-msg" data-i18n="listing.loading" class="col-lg-12 text-center"></div>
 
